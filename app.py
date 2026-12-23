@@ -25,7 +25,11 @@ ALLOWED_EXTENSIONS = {".xlsx", ".xls", ".csv"}
 def get_artifact():
     if not MODEL_PATH.exists():
         train_model()
-    return joblib.load(MODEL_PATH)
+    try:
+        return joblib.load(MODEL_PATH)
+    except (AttributeError, ImportError, ModuleNotFoundError, TypeError, ValueError):
+        train_model()
+        return joblib.load(MODEL_PATH)
 
 
 def read_tabular(path):

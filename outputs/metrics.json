@@ -14,77 +14,83 @@
     "RF_INTERFERENCE",
     "TELEMETRY_DAQ_FAULT"
   ],
+  "feature_columns": [
+    "VSWR",
+    "Return_Loss_dB",
+    "Insertion_Loss_dB",
+    "DTF_Peak_Distance_m"
+  ],
   "validation": {
-    "accuracy": 0.9586666666666667,
-    "balanced_accuracy": 0.9601923013024987,
+    "accuracy": 0.7686666666666667,
+    "balanced_accuracy": 0.779480502867016,
     "report": {
       "CABLE_FAULT": {
-        "precision": 0.9790209790209791,
-        "recall": 1.0,
-        "f1-score": 0.9893992932862191,
+        "precision": 0.9856115107913669,
+        "recall": 0.9785714285714285,
+        "f1-score": 0.982078853046595,
         "support": 140.0
       },
       "CONNECTOR_FAULT": {
-        "precision": 0.9680365296803652,
-        "recall": 0.9636363636363636,
-        "f1-score": 0.9658314350797267,
+        "precision": 0.981651376146789,
+        "recall": 0.9727272727272728,
+        "f1-score": 0.9771689497716894,
         "support": 220.0
       },
       "EXCESSIVE_CABLE_LOSS": {
-        "precision": 1.0,
+        "precision": 0.9814814814814815,
         "recall": 0.99375,
-        "f1-score": 0.9968652037617555,
+        "f1-score": 0.9875776397515528,
         "support": 160.0
       },
       "HIGH_VSWR": {
-        "precision": 0.9888888888888889,
-        "recall": 0.9888888888888889,
-        "f1-score": 0.9888888888888889,
+        "precision": 0.9943502824858758,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.9859943977591037,
         "support": 180.0
       },
       "IMPEDANCE_MISMATCH": {
-        "precision": 0.9553072625698324,
-        "recall": 0.95,
-        "f1-score": 0.9526462395543176,
+        "precision": 0.9510869565217391,
+        "recall": 0.9722222222222222,
+        "f1-score": 0.9615384615384616,
         "support": 180.0
       },
       "NORMAL": {
-        "precision": 0.8687943262411347,
-        "recall": 0.98,
-        "f1-score": 0.9210526315789473,
+        "precision": 0.486646884272997,
+        "recall": 0.656,
+        "f1-score": 0.5587734241908007,
         "support": 250.0
       },
       "RF_INTERFERENCE": {
-        "precision": 0.9683544303797469,
-        "recall": 0.8052631578947368,
-        "f1-score": 0.8793103448275862,
+        "precision": 0.5806451612903226,
+        "recall": 0.47368421052631576,
+        "f1-score": 0.5217391304347826,
         "support": 190.0
       },
       "TELEMETRY_DAQ_FAULT": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
+        "precision": 0.296875,
+        "recall": 0.2111111111111111,
+        "f1-score": 0.24675324675324675,
         "support": 180.0
       },
-      "accuracy": 0.9586666666666667,
+      "accuracy": 0.7686666666666667,
       "macro avg": {
-        "precision": 0.9660503020976184,
-        "recall": 0.9601923013024987,
-        "f1-score": 0.9617492546221802,
+        "precision": 0.7822935816238215,
+        "recall": 0.779480502867016,
+        "f1-score": 0.7777030129057791,
         "support": 1500.0
       },
       "weighted avg": {
-        "precision": 0.9607814694584152,
-        "recall": 0.9586666666666667,
-        "f1-score": 0.9582037972741646,
+        "precision": 0.7643909706899354,
+        "recall": 0.7686666666666667,
+        "f1-score": 0.7628506137706657,
         "support": 1500.0
       }
     },
     "confusion_matrix": [
       [
-        140,
+        137,
         0,
-        0,
+        3,
         0,
         0,
         0,
@@ -92,11 +98,11 @@
         0
       ],
       [
-        2,
-        212,
+        1,
+        214,
         0,
         0,
-        6,
+        5,
         0,
         0,
         0
@@ -115,30 +121,20 @@
         0,
         0,
         0,
-        178,
-        2,
+        176,
+        4,
         0,
         0,
         0
       ],
       [
         0,
-        7,
+        4,
         0,
-        2,
-        171,
-        0,
-        0,
-        0
-      ],
-      [
+        1,
+        175,
         0,
         0,
-        0,
-        0,
-        0,
-        245,
-        5,
         0
       ],
       [
@@ -147,9 +143,9 @@
         0,
         0,
         0,
-        37,
-        153,
-        0
+        164,
+        31,
+        55
       ],
       [
         0,
@@ -157,83 +153,93 @@
         0,
         0,
         0,
+        65,
+        90,
+        35
+      ],
+      [
         0,
         0,
-        180
+        0,
+        0,
+        0,
+        108,
+        34,
+        38
       ]
     ]
   },
   "test": {
-    "accuracy": 0.958,
-    "balanced_accuracy": 0.9462760416666667,
+    "accuracy": 0.7666666666666667,
+    "balanced_accuracy": 0.7625961538461539,
     "report": {
       "CABLE_FAULT": {
-        "precision": 0.9923664122137404,
-        "recall": 1.0,
-        "f1-score": 0.9961685823754789,
+        "precision": 0.9845559845559846,
+        "recall": 0.9807692307692307,
+        "f1-score": 0.9826589595375722,
         "support": 260.0
       },
       "CONNECTOR_FAULT": {
-        "precision": 0.9863945578231292,
-        "recall": 0.9666666666666667,
-        "f1-score": 0.9764309764309764,
+        "precision": 0.9864864864864865,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.9798657718120806,
         "support": 150.0
       },
       "EXCESSIVE_CABLE_LOSS": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
+        "precision": 0.9590163934426229,
+        "recall": 0.975,
+        "f1-score": 0.9669421487603306,
         "support": 120.0
       },
       "HIGH_VSWR": {
-        "precision": 0.9948453608247423,
-        "recall": 0.965,
-        "f1-score": 0.9796954314720813,
+        "precision": 0.9949238578680203,
+        "recall": 0.98,
+        "f1-score": 0.9874055415617129,
         "support": 200.0
       },
       "IMPEDANCE_MISMATCH": {
-        "precision": 0.9401197604790419,
+        "precision": 0.9573170731707317,
         "recall": 0.98125,
-        "f1-score": 0.9602446483180428,
+        "f1-score": 0.9691358024691358,
         "support": 160.0
       },
       "NORMAL": {
-        "precision": 0.8930635838150289,
-        "recall": 0.965625,
-        "f1-score": 0.9279279279279279,
+        "precision": 0.5706051873198847,
+        "recall": 0.61875,
+        "f1-score": 0.5937031484257871,
         "support": 320.0
       },
       "RF_INTERFERENCE": {
-        "precision": 0.8829787234042553,
-        "recall": 0.6916666666666667,
-        "f1-score": 0.7757009345794392,
+        "precision": 0.3381294964028777,
+        "recall": 0.39166666666666666,
+        "f1-score": 0.36293436293436293,
         "support": 120.0
       },
       "TELEMETRY_DAQ_FAULT": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
+        "precision": 0.27419354838709675,
+        "recall": 0.2,
+        "f1-score": 0.23129251700680273,
         "support": 170.0
       },
-      "accuracy": 0.958,
+      "accuracy": 0.7666666666666667,
       "macro avg": {
-        "precision": 0.9612210498199922,
-        "recall": 0.9462760416666667,
-        "f1-score": 0.9520210626379934,
+        "precision": 0.7581535034542131,
+        "recall": 0.7625961538461539,
+        "f1-score": 0.7592422815634732,
         "support": 1500.0
       },
       "weighted avg": {
-        "precision": 0.9580669855466379,
-        "recall": 0.958,
-        "f1-score": 0.9567118379960292,
+        "precision": 0.7606514014587198,
+        "recall": 0.7666666666666667,
+        "f1-score": 0.7626026324998377,
         "support": 1500.0
       }
     },
     "confusion_matrix": [
       [
-        260,
+        255,
         0,
-        0,
+        5,
         0,
         0,
         0,
@@ -241,8 +247,8 @@
         0
       ],
       [
-        2,
-        145,
+        1,
+        146,
         0,
         0,
         3,
@@ -251,9 +257,9 @@
         0
       ],
       [
+        3,
         0,
-        0,
-        120,
+        117,
         0,
         0,
         0,
@@ -264,8 +270,8 @@
         0,
         0,
         0,
-        193,
-        7,
+        196,
+        4,
         0,
         0,
         0
@@ -286,9 +292,9 @@
         0,
         0,
         0,
-        309,
-        11,
-        0
+        198,
+        54,
+        68
       ],
       [
         0,
@@ -296,9 +302,9 @@
         0,
         0,
         0,
-        37,
-        83,
-        0
+        51,
+        47,
+        22
       ],
       [
         0,
@@ -306,11 +312,11 @@
         0,
         0,
         0,
-        0,
-        0,
-        170
+        98,
+        38,
+        34
       ]
     ]
   },
-  "note": "Scores are on synthetic data; real-world accuracy is not established."
+  "note": "Scores are on the supplied dataset. If the dataset is synthetic, these scores do not establish real-world accuracy."
 }
